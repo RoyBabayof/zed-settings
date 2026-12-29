@@ -37,7 +37,7 @@
   "show_whitespaces": "selection",
   "relative_line_numbers": "enabled",
   "inlay_hints": {
-    "show_background": true,
+    "show_background": false,
     "enabled": true,
   },
   "terminal": {
@@ -117,8 +117,8 @@
     "editor.active_wrap_guide": "#abb2bf26",
     // Tree-sitter syntax (non-Rust languages; Rust is fully LSP-driven below)
     "syntax": {
-      "comment": { "color": "#7f848e", "font_style": "italic" },
-      "comment.doc": { "color": "#7f848e", "font_style": "italic" },
+      "comment": { "color": "#7f848e", "font_style": "normal" },
+      "comment.doc": { "color": "#7f848e", "font_style": "normal" },
       "keyword": { "color": "#dd55e8", "font_style": null, "font_weight": null },
       "keyword.operator": { "color": "#abb2bf" },
       "string": { "color": "#85d072" },
