@@ -178,7 +178,7 @@
       { "token_type": "macro", "foreground_color": "#d99a5e" },
       { "token_type": "procMacro", "foreground_color": "#d99a5e" },
       // literals
-      { "token_type": "comment", "foreground_color": "#7f848e", "font_style": "italic" },
+      { "token_type": "comment", "foreground_color": "#7f848e", "font_style": "normal" },
       { "token_type": "string", "foreground_color": "#85d072" },
       { "token_type": "character", "foreground_color": "#85d072" },
       { "token_type": "number", "foreground_color": "#d99a5e" },
